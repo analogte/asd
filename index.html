@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ศูนย์ข้อมูลภาษีประเทศไทย | Thai Tax Information Center</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">🏛️ ภาษีไทย</a>
+            <ul class="nav-links">
+                <li><a href="#home">หน้าแรก</a></li>
+                <li><a href="#tax-types">ประเภทภาษี</a></li>
+                <li><a href="#calculator">คำนวณภาษี</a></li>
+                <li><a href="#deadlines">กำหนดการ</a></li>
+                <li><a href="#faq">คำถามที่พบบ่อย</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>ศูนย์ข้อมูลภาษีประเทศไทย</h1>
+            <p>เรียนรู้เกี่ยวกับระบบภาษีของประเทศไทย พร้อมเครื่องมือคำนวณภาษีออนไลน์</p>
+            <a href="#tax-types" class="btn btn-primary">เริ่มต้นเรียนรู้</a>
+        </div>
+    </header>
+
+    <!-- Tax Types Section -->
+    <section id="tax-types" class="section">
+        <div class="container">
+            <h2 class="section-title">ประเภทภาษีในประเทศไทย</h2>
+            <div class="tax-grid">
+                <!-- Personal Income Tax -->
+                <div class="tax-card">
+                    <div class="tax-icon">👤</div>
+                    <h3>ภาษีเงินได้บุคคลธรรมดา</h3>
+                    <p>ภาษีที่เรียกเก็บจากรายได้ของบุคคลธรรมดา มีอัตราก้าวหน้าตั้งแต่ 0% ถึง 35%</p>
+                    <div class="tax-details">
+                        <h4>อัตราภาษีเงินได้บุคคลธรรมดา ปี 2567</h4>
+                        <table class="tax-table">
+                            <thead>
+                                <tr>
+                                    <th>เงินได้สุทธิ (บาท)</th>
+                                    <th>อัตราภาษี</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>0 - 150,000</td><td>ยกเว้น</td></tr>
+                                <tr><td>150,001 - 300,000</td><td>5%</td></tr>
+                                <tr><td>300,001 - 500,000</td><td>10%</td></tr>
+                                <tr><td>500,001 - 750,000</td><td>15%</td></tr>
+                                <tr><td>750,001 - 1,000,000</td><td>20%</td></tr>
+                                <tr><td>1,000,001 - 2,000,000</td><td>25%</td></tr>
+                                <tr><td>2,000,001 - 5,000,000</td><td>30%</td></tr>
+                                <tr><td>5,000,001 ขึ้นไป</td><td>35%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Corporate Income Tax -->
+                <div class="tax-card">
+                    <div class="tax-icon">🏢</div>
+                    <h3>ภาษีเงินได้นิติบุคคล</h3>
+                    <p>ภาษีที่เรียกเก็บจากกำไรสุทธิของนิติบุคคล อัตราปกติ 20%</p>
+                    <div class="tax-details">
+                        <h4>อัตราภาษีเงินได้นิติบุคคล</h4>
+                        <table class="tax-table">
+                            <thead>
+                                <tr>
+                                    <th>ประเภทกิจการ</th>
+                                    <th>อัตราภาษี</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>บริษัททั่วไป</td><td>20%</td></tr>
+                                <tr><td>SME (กำไรไม่เกิน 300,000)</td><td>ยกเว้น</td></tr>
+                                <tr><td>SME (กำไร 300,001 - 3,000,000)</td><td>15%</td></tr>
+                                <tr><td>บริษัทจดทะเบียน SET</td><td>20%</td></tr>
+                                <tr><td>กิจการ BOI</td><td>ยกเว้น/ลดหย่อน</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- VAT -->
+                <div class="tax-card">
+                    <div class="tax-icon">🛒</div>
+                    <h3>ภาษีมูลค่าเพิ่ม (VAT)</h3>
+                    <p>ภาษีที่เรียกเก็บจากการขายสินค้าและบริการ อัตราปัจจุบัน 7%</p>
+                    <div class="tax-details">
+                        <h4>รายละเอียด VAT</h4>
+                        <ul class="tax-list">
+                            <li><strong>อัตราปกติ:</strong> 7% (รวมภาษีท้องถิ่น)</li>
+                            <li><strong>อัตรา 0%:</strong> ส่งออกสินค้า</li>
+                            <li><strong>ยกเว้น:</strong> สินค้าเกษตร, การศึกษา, การรักษาพยาบาล</li>
+                            <li><strong>จดทะเบียน:</strong> รายได้เกิน 1.8 ล้านบาท/ปี</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Withholding Tax -->
+                <div class="tax-card">
+                    <div class="tax-icon">✂️</div>
+                    <h3>ภาษีหัก ณ ที่จ่าย</h3>
+                    <p>ภาษีที่ผู้จ่ายเงินหักไว้ก่อนจ่ายให้ผู้รับเงิน</p>
+                    <div class="tax-details">
+                        <h4>อัตราภาษีหัก ณ ที่จ่าย</h4>
+                        <table class="tax-table">
+                            <thead>
+                                <tr>
+                                    <th>ประเภทเงินได้</th>
+                                    <th>อัตรา</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>ค่าจ้างทำของ</td><td>3%</td></tr>
+                                <tr><td>ค่าบริการ</td><td>3%</td></tr>
+                                <tr><td>ค่าเช่า</td><td>5%</td></tr>
+                                <tr><td>ค่าโฆษณา</td><td>2%</td></tr>
+                                <tr><td>ค่าขนส่ง</td><td>1%</td></tr>
+                                <tr><td>ดอกเบี้ย</td><td>15%</td></tr>
+                                <tr><td>เงินปันผล</td><td>10%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Specific Business Tax -->
+                <div class="tax-card">
+                    <div class="tax-icon">🏦</div>
+                    <h3>ภาษีธุรกิจเฉพาะ</h3>
+                    <p>ภาษีสำหรับธุรกิจเฉพาะบางประเภทที่ไม่อยู่ในระบบ VAT</p>
+                    <div class="tax-details">
+                        <h4>อัตราภาษีธุรกิจเฉพาะ</h4>
+                        <table class="tax-table">
+                            <thead>
+                                <tr>
+                                    <th>ประเภทธุรกิจ</th>
+                                    <th>อัตรา</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>ธนาคาร</td><td>3%</td></tr>
+                                <tr><td>ธุรกิจการเงิน</td><td>3%</td></tr>
+                                <tr><td>ประกันชีวิต</td><td>2.5%</td></tr>
+                                <tr><td>โรงรับจำนำ</td><td>2.5%</td></tr>
+                                <tr><td>ขายอสังหาริมทรัพย์</td><td>3%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Stamp Duty -->
+                <div class="tax-card">
+                    <div class="tax-icon">📜</div>
+                    <h3>อากรแสตมป์</h3>
+                    <p>ภาษีที่เรียกเก็บจากการทำตราสารและเอกสารบางประเภท</p>
+                    <div class="tax-details">
+                        <h4>อัตราอากรแสตมป์</h4>
+                        <table class="tax-table">
+                            <thead>
+                                <tr>
+                                    <th>ประเภทตราสาร</th>
+                                    <th>อัตรา</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>สัญญาเช่าที่ดิน/อาคาร</td><td>1 บาท/1,000 บาท</td></tr>
+                                <tr><td>สัญญาจ้างทำของ</td><td>1 บาท/1,000 บาท</td></tr>
+                                <tr><td>สัญญากู้ยืมเงิน</td><td>1 บาท/2,000 บาท</td></tr>
+                                <tr><td>หนังสือมอบอำนาจ</td><td>10-30 บาท</td></tr>
+                                <tr><td>ใบรับเงิน (เกิน 200 บาท)</td><td>1 บาท</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tax Calculator Section -->
+    <section id="calculator" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">เครื่องคำนวณภาษีเงินได้บุคคลธรรมดา</h2>
+            <div class="calculator-container">
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label for="income">รายได้ต่อปี (บาท)</label>
+                        <input type="number" id="income" placeholder="กรอกรายได้ต่อปี" min="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="expenses">ค่าใช้จ่าย (บาท)</label>
+                        <input type="number" id="expenses" placeholder="หักค่าใช้จ่าย 50% ไม่เกิน 100,000" min="0" max="100000">
+                        <small>*สูงสุด 100,000 บาท สำหรับเงินเดือน</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="personal">ค่าลดหย่อนส่วนตัว (บาท)</label>
+                        <input type="number" id="personal" value="60000" min="0">
+                        <small>*ค่าลดหย่อนส่วนตัว 60,000 บาท</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="spouse">ค่าลดหย่อนคู่สมรส (บาท)</label>
+                        <input type="number" id="spouse" value="0" min="0">
+                        <small>*คู่สมรสไม่มีเงินได้ 60,000 บาท</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="children">จำนวนบุตร (คน)</label>
+                        <input type="number" id="children" value="0" min="0" max="10">
+                        <small>*คนละ 30,000 บาท</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="ssf">กองทุน SSF (บาท)</label>
+                        <input type="number" id="ssf" value="0" min="0">
+                        <small>*ไม่เกิน 30% ของรายได้ และไม่เกิน 200,000 บาท</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="insurance">เบี้ยประกันชีวิต (บาท)</label>
+                        <input type="number" id="insurance" value="0" min="0" max="100000">
+                        <small>*ไม่เกิน 100,000 บาท</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="socialSecurity">ประกันสังคม (บาท)</label>
+                        <input type="number" id="socialSecurity" value="0" min="0" max="9000">
+                        <small>*ไม่เกิน 9,000 บาท</small>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-block" onclick="calculateTax()">คำนวณภาษี</button>
+                </div>
+                <div class="calculator-result" id="result">
+                    <h3>ผลการคำนวณ</h3>
+                    <div class="result-item">
+                        <span>รายได้รวม:</span>
+                        <span id="totalIncome">0 บาท</span>
+                    </div>
+                    <div class="result-item">
+                        <span>หักค่าใช้จ่าย:</span>
+                        <span id="totalExpenses">0 บาท</span>
+                    </div>
+                    <div class="result-item">
+                        <span>หักค่าลดหย่อน:</span>
+                        <span id="totalDeductions">0 บาท</span>
+                    </div>
+                    <div class="result-item highlight">
+                        <span>เงินได้สุทธิ:</span>
+                        <span id="netIncome">0 บาท</span>
+                    </div>
+                    <div class="result-item highlight-tax">
+                        <span>ภาษีที่ต้องชำระ:</span>
+                        <span id="taxAmount">0 บาท</span>
+                    </div>
+                    <div class="result-item">
+                        <span>อัตราภาษีเฉลี่ย:</span>
+                        <span id="effectiveRate">0%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deadlines Section -->
+    <section id="deadlines" class="section">
+        <div class="container">
+            <h2 class="section-title">กำหนดการยื่นภาษี</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">มกราคม - มีนาคม</div>
+                    <div class="timeline-content">
+                        <h4>ภ.ง.ด.90/91</h4>
+                        <p>ยื่นแบบภาษีเงินได้บุคคลธรรมดาประจำปี (ยื่นออนไลน์ขยายถึง 8 เมษายน)</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">ทุกเดือน</div>
+                    <div class="timeline-content">
+                        <h4>ภ.ง.ด.1/3/53</h4>
+                        <p>ยื่นภาษีหัก ณ ที่จ่าย ภายในวันที่ 7 ของเดือนถัดไป (ออนไลน์ ภายในวันที่ 15)</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">ทุกเดือน</div>
+                    <div class="timeline-content">
+                        <h4>ภ.พ.30</h4>
+                        <p>ยื่นแบบภาษีมูลค่าเพิ่ม ภายในวันที่ 15 ของเดือนถัดไป (ออนไลน์ ภายในวันที่ 23)</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">พฤษภาคม</div>
+                    <div class="timeline-content">
+                        <h4>ภ.ง.ด.50</h4>
+                        <p>ยื่นแบบภาษีเงินได้นิติบุคคลประจำปี ภายใน 150 วันหลังสิ้นรอบบัญชี</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">สิงหาคม</div>
+                    <div class="timeline-content">
+                        <h4>ภ.ง.ด.51</h4>
+                        <p>ยื่นแบบภาษีเงินได้นิติบุคคลครึ่งปี ภายใน 2 เดือนหลังครึ่งรอบบัญชี</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">คำถามที่พบบ่อย</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>ใครบ้างที่ต้องยื่นภาษีเงินได้บุคคลธรรมดา?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>ผู้มีเงินได้พึงประเมินในปีภาษีที่ผ่านมาต้องยื่นแบบภาษี ดังนี้:</p>
+                        <ul>
+                            <li>บุคคลธรรมดาที่มีเงินได้เกิน 120,000 บาท/ปี (โสด)</li>
+                            <li>บุคคลธรรมดาที่มีเงินได้เกิน 220,000 บาท/ปี (สมรส)</li>
+                            <li>ห้างหุ้นส่วนสามัญหรือคณะบุคคลที่มิใช่นิติบุคคลที่มีเงินได้เกิน 60,000 บาท/ปี</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>ค่าลดหย่อนมีอะไรบ้าง?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li><strong>ส่วนตัว:</strong> 60,000 บาท</li>
+                            <li><strong>คู่สมรส:</strong> 60,000 บาท (กรณีไม่มีเงินได้)</li>
+                            <li><strong>บุตร:</strong> คนละ 30,000 บาท (คนที่ 2 เป็นต้นไปเกิดตั้งแต่ปี 2561 ลดหย่อนได้ 60,000 บาท)</li>
+                            <li><strong>บิดามารดา:</strong> คนละ 30,000 บาท (อายุ 60 ปีขึ้นไป)</li>
+                            <li><strong>ประกันชีวิต:</strong> ไม่เกิน 100,000 บาท</li>
+                            <li><strong>ประกันสุขภาพ:</strong> ไม่เกิน 25,000 บาท</li>
+                            <li><strong>เบี้ยประกันสุขภาพบิดามารดา:</strong> ไม่เกิน 15,000 บาท</li>
+                            <li><strong>กองทุน SSF:</strong> ไม่เกิน 30% ของรายได้ และไม่เกิน 200,000 บาท</li>
+                            <li><strong>กองทุน RMF:</strong> ไม่เกิน 30% ของรายได้ และไม่เกิน 500,000 บาท</li>
+                            <li><strong>กองทุนสำรองเลี้ยงชีพ:</strong> ไม่เกิน 15% ของค่าจ้าง และไม่เกิน 500,000 บาท</li>
+                            <li><strong>ประกันสังคม:</strong> ตามจริง ไม่เกิน 9,000 บาท</li>
+                            <li><strong>ดอกเบี้ยบ้าน:</strong> ไม่เกิน 100,000 บาท</li>
+                            <li><strong>เงินบริจาค:</strong> ไม่เกิน 10% ของเงินได้หลังหักค่าใช้จ่ายและลดหย่อน</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>ยื่นภาษีออนไลน์ได้ที่ไหน?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>สามารถยื่นภาษีออนไลน์ได้ที่เว็บไซต์กรมสรรพากร:</p>
+                        <ul>
+                            <li><strong>ภาษีบุคคลธรรมดา:</strong> <a href="https://efiling.rd.go.th" target="_blank">efiling.rd.go.th</a></li>
+                            <li><strong>ภาษีนิติบุคคล:</strong> <a href="https://rdserver.rd.go.th" target="_blank">rdserver.rd.go.th</a></li>
+                            <li><strong>ข้อมูลภาษีทั่วไป:</strong> <a href="https://www.rd.go.th" target="_blank">www.rd.go.th</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>หากไม่ยื่นภาษีตามกำหนดจะเป็นอย่างไร?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>หากไม่ยื่นภาษีหรือยื่นล่าช้า อาจมีบทลงโทษดังนี้:</p>
+                        <ul>
+                            <li><strong>ค่าปรับ:</strong> ไม่เกิน 2,000 บาท</li>
+                            <li><strong>เงินเพิ่ม:</strong> 1.5% ต่อเดือนของภาษีที่ต้องชำระ</li>
+                            <li><strong>โทษทางอาญา:</strong> กรณีจงใจหลีกเลี่ยงภาษี จำคุกไม่เกิน 1 ปี หรือปรับไม่เกิน 200,000 บาท หรือทั้งจำทั้งปรับ</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>ธุรกิจใดต้องจดทะเบียน VAT?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>ผู้ประกอบการที่ต้องจดทะเบียนภาษีมูลค่าเพิ่ม:</p>
+                        <ul>
+                            <li>มีรายได้จากการขายสินค้าหรือให้บริการเกินกว่า 1.8 ล้านบาทต่อปี</li>
+                            <li>ต้องจดทะเบียนภายใน 30 วันนับจากวันที่มีรายได้เกินเกณฑ์</li>
+                            <li>กิจการที่ได้รับยกเว้น: สินค้าเกษตร, หนังสือพิมพ์, การศึกษา, การรักษาพยาบาล</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">ติดต่อสอบถาม</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h4>สายด่วนกรมสรรพากร</h4>
+                    <p>1161</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🌐</div>
+                    <h4>เว็บไซต์กรมสรรพากร</h4>
+                    <p><a href="https://www.rd.go.th" target="_blank">www.rd.go.th</a></p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h4>อีเมล</h4>
+                    <p>contact@rd.go.th</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🏢</div>
+                    <h4>สำนักงานใหญ่</h4>
+                    <p>90 ซอยพหลโยธิน 7 ถนนพหลโยธิน แขวงพญาไท เขตพญาไท กรุงเทพฯ 10400</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>🏛️ ภาษีไทย</h4>
+                    <p>ศูนย์รวมข้อมูลภาษีของประเทศไทย</p>
+                </div>
+                <div class="footer-section">
+                    <h4>ลิงก์ที่เกี่ยวข้อง</h4>
+                    <ul>
+                        <li><a href="https://www.rd.go.th" target="_blank">กรมสรรพากร</a></li>
+                        <li><a href="https://efiling.rd.go.th" target="_blank">ยื่นภาษีออนไลน์</a></li>
+                        <li><a href="https://www.mof.go.th" target="_blank">กระทรวงการคลัง</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>หมายเหตุ</h4>
+                    <p>ข้อมูลในเว็บไซต์นี้เป็นข้อมูลทั่วไปเพื่อการศึกษา กรุณาตรวจสอบข้อมูลล่าสุดจากกรมสรรพากร</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2567 ศูนย์ข้อมูลภาษีไทย - เว็บไซต์เพื่อการศึกษา</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tax Calculator Function
+        function calculateTax() {
+            const income = parseFloat(document.getElementById('income').value) || 0;
+            let expenses = parseFloat(document.getElementById('expenses').value) || 0;
+            const personal = parseFloat(document.getElementById('personal').value) || 60000;
+            const spouse = parseFloat(document.getElementById('spouse').value) || 0;
+            const children = parseInt(document.getElementById('children').value) || 0;
+            const ssf = parseFloat(document.getElementById('ssf').value) || 0;
+            const insurance = parseFloat(document.getElementById('insurance').value) || 0;
+            const socialSecurity = parseFloat(document.getElementById('socialSecurity').value) || 0;
+
+            // Calculate expenses (50% of income, max 100,000)
+            if (expenses === 0) {
+                expenses = Math.min(income * 0.5, 100000);
+            }
+
+            // Calculate total deductions
+            const childrenDeduction = children * 30000;
+            const totalDeductions = personal + spouse + childrenDeduction + ssf + insurance + socialSecurity;
+
+            // Calculate net income
+            const netIncome = Math.max(0, income - expenses - totalDeductions);
+
+            // Calculate tax using progressive rates
+            let tax = 0;
+            let remainingIncome = netIncome;
+
+            const taxBrackets = [
+                { limit: 150000, rate: 0 },
+                { limit: 300000, rate: 0.05 },
+                { limit: 500000, rate: 0.10 },
+                { limit: 750000, rate: 0.15 },
+                { limit: 1000000, rate: 0.20 },
+                { limit: 2000000, rate: 0.25 },
+                { limit: 5000000, rate: 0.30 },
+                { limit: Infinity, rate: 0.35 }
+            ];
+
+            let previousLimit = 0;
+            for (const bracket of taxBrackets) {
+                if (remainingIncome <= 0) break;
+                const taxableInBracket = Math.min(remainingIncome, bracket.limit - previousLimit);
+                tax += taxableInBracket * bracket.rate;
+                remainingIncome -= taxableInBracket;
+                previousLimit = bracket.limit;
+            }
+
+            // Calculate effective tax rate
+            const effectiveRate = income > 0 ? (tax / income * 100).toFixed(2) : 0;
+
+            // Display results
+            document.getElementById('totalIncome').textContent = formatNumber(income) + ' บาท';
+            document.getElementById('totalExpenses').textContent = formatNumber(expenses) + ' บาท';
+            document.getElementById('totalDeductions').textContent = formatNumber(totalDeductions) + ' บาท';
+            document.getElementById('netIncome').textContent = formatNumber(netIncome) + ' บาท';
+            document.getElementById('taxAmount').textContent = formatNumber(tax) + ' บาท';
+            document.getElementById('effectiveRate').textContent = effectiveRate + '%';
+
+            // Add animation
+            document.getElementById('result').classList.add('show');
+        }
+
+        // Format number with commas
+        function formatNumber(num) {
+            return num.toLocaleString('th-TH', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        }
+
+        // FAQ Toggle Function
+        function toggleFaq(element) {
+            const faqItem = element.parentElement;
+            const answer = faqItem.querySelector('.faq-answer');
+            const icon = element.querySelector('.faq-icon');
+
+            if (answer.style.maxHeight) {
+                answer.style.maxHeight = null;
+                icon.textContent = '+';
+                faqItem.classList.remove('active');
+            } else {
+                // Close all other FAQ items
+                document.querySelectorAll('.faq-answer').forEach(a => a.style.maxHeight = null);
+                document.querySelectorAll('.faq-icon').forEach(i => i.textContent = '+');
+                document.querySelectorAll('.faq-item').forEach(f => f.classList.remove('active'));
+
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+                icon.textContent = '-';
+                faqItem.classList.add('active');
+            }
+        }
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
